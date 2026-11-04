@@ -1,3 +1,12 @@
+**This repository is no longer maintained.** Development continues in the Nice UI monorepo.
+
+- New location: https://github.com/niceprototypes/nice-ux/tree/main/packages/config-eslint
+- New npm package: `@niceprototypes/config-eslint`
+
+---
+
+# Legacy documentation
+
 # nice-config-eslint
 
 Shared ESLint configuration for the `nice-*` ecosystem (React + TypeScript +
